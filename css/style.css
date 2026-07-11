@@ -4,25 +4,25 @@
     box-sizing: border-box;
 }
 body {
-  background: rgba(0, 0, 0, 0.9);
-  color: #fff;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: rgba(0, 0, 0, 0.9);
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
-header {
+
+.main-header {
     background-image: url(/assets/img/background.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
 
     min-height: 100vh; 
-    width: 100%;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-
 }
+
 .header-content {
     max-width: 300px;
 }
@@ -31,12 +31,12 @@ header {
     width: 180px;
 }
 .title {
-  font-size: 2.2rem;
-  margin-top: 1rem;
+    font-size: 2.2rem;
+    margin-top: 1rem;
 }
 .text {
-  line-height: 1.7;
-  margin-top: 1rem;
+    line-height: 1.7;
+    margin-top: 1rem;
 }
 .services {
     max-width: 960px;
@@ -49,9 +49,11 @@ header {
     align-items: flex-start;        
     text-align: center;
 }
-h3 {
+
+.section-title {
     margin: 18px 0px;
 }
+
 .icon {
     font-size: 3em;
 }
@@ -67,7 +69,6 @@ h3 {
     display: flex;
     align-items: center; 
     justify-content: space-around;
-
 }
 .about-text {
     display: flex;
@@ -78,11 +79,8 @@ h3 {
 .fa-laptop-code {
     margin-right: 4rem;  
 }
-footer {
+
+.main-footer {
     padding: 2.2rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
     text-align: center;
 }
